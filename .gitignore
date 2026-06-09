@@ -1,0 +1,30 @@
+# Raw data
+data/raw/*
+!data/raw/.gitkeep
+
+# Processed large data
+data/processed/*
+!data/processed/.gitkeep
+
+# DuckDB database files
+outputs/*.duckdb
+outputs/*.wal
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment / system
+.env
+.DS_Store
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+
+# Editor history
+.history/

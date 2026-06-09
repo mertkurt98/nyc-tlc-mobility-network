@@ -1,0 +1,4 @@
+model,MAE,RMSE,MAPE,R2
+Train Mean Forecast,9359.377,11587.956,58.1,-0.0
+Hour-of-Day Average Forecast,4668.982,6210.466,20.371,0.713
+Day-of-Week + Hour Average Forecast,1864.1,2609.147,6.886,0.949

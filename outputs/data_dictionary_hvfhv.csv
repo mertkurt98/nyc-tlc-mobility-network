@@ -1,0 +1,26 @@
+column_name,column_type,standardized_column,description,forecasting_usage
+hvfhs_license_num,VARCHAR,hvfhs_license_num,License number of the high-volume for-hire service company.,provider / categorical feature
+dispatching_base_num,VARCHAR,dispatching_base_num,Base number of the company that dispatched the trip.,dispatching base feature
+originating_base_num,VARCHAR,originating_base_num,Base number where the trip originated.,originating base feature
+request_datetime,TIMESTAMP,request_datetime,Time when the passenger requested the trip.,optional time feature
+on_scene_datetime,TIMESTAMP,on_scene_datetime,Time when the driver arrived at the pickup location.,optional time feature
+pickup_datetime,TIMESTAMP,pickup_datetime,Time when the passenger was picked up.,main time column for hourly aggregation
+dropoff_datetime,TIMESTAMP,dropoff_datetime,Time when the passenger was dropped off.,duration validation
+PULocationID,INTEGER,pickup_location_id,Pickup taxi zone location ID.,main pickup location feature
+DOLocationID,INTEGER,dropoff_location_id,Dropoff taxi zone location ID.,dropoff location / route feature
+trip_miles,DOUBLE,trip_miles,Trip distance in miles.,trip characteristic
+trip_time,BIGINT,trip_time_seconds,Trip duration in seconds.,trip duration feature
+base_passenger_fare,DOUBLE,base_passenger_fare,Base passenger fare before additional fees and tips.,fare-related feature
+tolls,DOUBLE,tolls,Toll amount charged during the trip.,fare-related feature
+bcf,DOUBLE,black_car_fund_fee,Black car fund fee.,fee-related feature
+sales_tax,DOUBLE,sales_tax,Sales tax amount.,fare-related feature
+congestion_surcharge,DOUBLE,congestion_surcharge,Congestion surcharge amount.,fee-related feature
+airport_fee,DOUBLE,airport_fee,Airport-related fee.,airport-related fee feature
+tips,DOUBLE,tips,Tip amount paid by the passenger.,tip-related feature
+driver_pay,DOUBLE,driver_pay,Amount paid to the driver.,driver payment feature
+shared_request_flag,VARCHAR,shared_request_flag,Indicates whether the passenger requested a shared ride.,categorical ride-sharing flag
+shared_match_flag,VARCHAR,shared_match_flag,Indicates whether the trip was matched as a shared ride.,categorical ride-sharing flag
+access_a_ride_flag,VARCHAR,access_a_ride_flag,Indicates whether the trip was related to Access-A-Ride service.,accessibility-related flag
+wav_request_flag,VARCHAR,wav_request_flag,Indicates whether a wheelchair-accessible vehicle was requested.,wheelchair-accessible vehicle request flag
+wav_match_flag,VARCHAR,wav_match_flag,Indicates whether a wheelchair-accessible vehicle was matched.,wheelchair-accessible vehicle match flag
+cbd_congestion_fee,DOUBLE,cbd_congestion_fee,Central Business District congestion fee.,congestion fee-related feature

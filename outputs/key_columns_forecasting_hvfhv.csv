@@ -1,0 +1,10 @@
+column_name,forecasting_role
+pickup_datetime,Used to aggregate trip records into hourly demand.
+PULocationID,Optional location feature for pickup-zone-level demand forecasting.
+DOLocationID,Optional route feature for origin-destination flow analysis.
+hvfhs_license_num,Optional provider-level categorical feature.
+trip_miles,Not used directly in the initial forecast; known after trip completion.
+trip_time,Not used directly in the initial forecast; known after trip completion.
+base_passenger_fare,Not used directly in the initial forecast; known after trip completion.
+tips,Not used directly in the initial forecast; known after trip completion.
+driver_pay,Not used directly in the initial forecast; known after trip completion.

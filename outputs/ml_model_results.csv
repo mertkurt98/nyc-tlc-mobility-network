@@ -1,0 +1,6 @@
+model,MAE,RMSE,MAPE,R2
+Day-of-Week + Hour Baseline,1864.1,2609.147,6.886,0.949
+Linear Regression,2693.414,3388.806,11.675,0.914
+Ridge Regression,2692.371,3387.866,11.67,0.915
+Random Forest Regressor,2123.748,3650.959,8.998,0.901
+Gradient Boosting Regressor,2508.506,4218.267,11.164,0.867
